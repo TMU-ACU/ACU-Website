@@ -12,6 +12,8 @@ const LINKS = {
   officeMap: "https://www.google.com/maps/search/?api=1&query=Kerr+Hall+East+Toronto+Metropolitan+University",
   feedback: "",     // feedback form (blank sends people to the message form)
   drive: "https://drive.google.com/drive/folders/0B3qGvEhOOiYYOXZHNlllSGNvNGM?resourcekey=0-1Z0TNBp8K18uQ5e6cmpT5g",        // shared folder of past exams and notes
+  internships: "https://www.torontomu.ca/engineering-architectural-science/programs/undergraduate-programs/aerias-internship/",
+  // A resource card with a blank link stays hidden on the Academics page until you add one.
   submit: "",       // form for sending in notes and past exams
   officeHours: "",  // department office hours page
   tutoring: "",     // tutoring sign-up
