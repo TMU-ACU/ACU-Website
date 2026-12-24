@@ -34,7 +34,7 @@ const FORM_KEY = "";
    key: a Google Cloud API key limited to the Google Calendar API and to this site's address */
 const GOOGLE_CALENDAR = {
   id: "c_c5893f8ce68b5a5910d3549a976c279ed4a4ace3e4a80abb834afba8997aab38@group.calendar.google.com",
-  key: ""
+  key: "AIzaSyDEm0qZd0TJZLpn2MzEsyJRVyqvsg-_Q0U"
 };
 
 /* Past events from before the Google Calendar, and the backup list if Google can't be reached.
