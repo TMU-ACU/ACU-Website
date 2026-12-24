@@ -22,6 +22,10 @@ const LINKS = {
   tableB: "https://www.torontomu.ca/calendar/2026-2027/liberal-studies/table_b/"
 };
 
+/* Sends the Contact page form straight to the ACU inbox, through web3forms.com.
+   Paste the access key they emailed to that inbox. While it's blank, the form opens the visitor's email app. */
+const FORM_KEY = "";
+
 /* Events come from this Google Calendar once both lines are filled in. After that, add, move or
    delete events in Google Calendar and the site follows by itself.
      Title = event name, Location = room, Description = the short blurb.
@@ -29,7 +33,7 @@ const LINKS = {
    id:  Google Calendar > the calendar's settings > Integrate calendar > Calendar ID
    key: a Google Cloud API key limited to the Google Calendar API and to this site's address */
 const GOOGLE_CALENDAR = {
-  id: "",
+  id: "c_c5893f8ce68b5a5910d3549a976c279ed4a4ace3e4a80abb834afba8997aab38@group.calendar.google.com",
   key: ""
 };
 
