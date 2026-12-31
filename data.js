@@ -84,7 +84,8 @@ const CLUBS = [
 ];
 
 /* The exec, in the order they appear. group is "exec" for the president and VPs, "reps" for specialists and year reps.
-   Photos go in the team folder, about 480 x 600. Leave photo as "" to show initials instead. */
+   Photos go in the team folder, about 480 x 600. Leave photo as "" to show initials instead.
+   Add link: "https://www.linkedin.com/in/..." or link: "mailto:..." to show a contact link under someone's name. */
 const TEAM = [
   { role: "President", name: "Sanaz Naser", group: "exec", photo: "" },
   { role: "VP Operations", name: "Amolika Srivastava", group: "exec", photo: "" },
@@ -100,6 +101,20 @@ const TEAM = [
   { role: "Second Year Rep", name: "Peter Taormina", group: "reps", photo: "" },
   { role: "First Year Rep", name: "Bhadra Menon", group: "reps", photo: "" }
 ];
+
+/* Sponsors page. It stays hidden, along with every link to it, until tiers has something in it.
+   reach:   [["500+", "aerospace students"]]
+   tiers:   [{ name: "Gold", price: "$5,000+", benefits: ["Logo on event materials"] }]
+   current: [{ name: "Company", logo: "sponsors/company.webp", site: "https://..." }]
+   package: the file name of the sponsorship package PDF, once it's uploaded here */
+const SPONSORS = {
+  intro: "",
+  reach: [],
+  tiers: [],
+  other: "",
+  current: [],
+  package: ""
+};
 
 /* Student reviews by course code, for example:
    "AER 504": [{ by: "First name", text: "What you wish you knew going in." }] */
