@@ -84,8 +84,9 @@ const CLUBS = [
 ];
 
 /* The exec, in the order they appear. group is "exec" for the president and VPs, "reps" for specialists and year reps.
-   Photos go in the team folder, about 480 x 600. Leave photo as "" to show initials instead.
-   Add link: "https://www.linkedin.com/in/..." or link: "mailto:..." to show a contact link under someone's name. */
+   Photos go in the team folder, about 480 x 600. Leave photo as "" to show an outline instead.
+   Add link: "https://www.linkedin.com/in/..." or link: "mailto:..." to change the Contact link,
+   which otherwise emails the ACU inbox with their role in the subject. */
 const TEAM = [
   { role: "President", name: "Sanaz Naser", group: "exec", photo: "" },
   { role: "VP Operations", name: "Amolika Srivastava", group: "exec", photo: "" },
